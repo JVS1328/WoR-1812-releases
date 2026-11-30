@@ -2,7 +2,7 @@
 
 Public release files for **War of Rights: War of 1812**, read by the
 [WoR Mod Manager](https://github.com/JVS1328/WoR-ModManager-releases). The mod's source lives in the private
-`WoR-Napoleon` repo; this repo only holds what players download.
+`WoR-1812` repo; this repo only holds what players download.
 
 ## What the manager reads
 
@@ -18,7 +18,7 @@ they open or refresh the manager (GitHub can take ~5 minutes).
 
 ## Releasing a new version
 
-1. Make your changes in `..\WoR-Napoleon`, **commit them**, and build, so `..\WoR-Napoleon\out\final\z_w12_*.pak` is the new full set.
+1. Make your changes in `..\WoR-1812`, **commit them**, and build, so `..\WoR-1812\out\final\z_w12_*.pak` is the new full set.
 2. Draft the changelog from your commits since the last release, then edit it into player-friendly notes
    (it's shown to players before they update):
 

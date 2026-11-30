@@ -1,5 +1,5 @@
 # Publishes a new War of 1812 version for the WoR Mod Manager. See README.md.
-#   .\release.ps1 1.3.4 -DraftChangelog   fill changelog.txt from the WoR-Napoleon commits since the last release, then edit it
+#   .\release.ps1 1.3.4 -DraftChangelog   fill changelog.txt from the WoR-1812 commits since the last release, then edit it
 #   .\release.ps1 1.3.4 -DryRun           check paks, size, game build and freshness without uploading
 #   .\release.ps1 1.3.4                   publish
 #   -Prerelease  publish a test release players don't get     -Force  skip the "nothing new / stale build / dropped paks" checks
@@ -16,7 +16,7 @@ $ErrorActionPreference = 'Stop'
 
 $Name   = 'War of 1812'
 $Repo   = 'JVS1328/WoR-1812-releases'
-$Source = Join-Path $PSScriptRoot '..\WoR-Napoleon'
+$Source = Join-Path $PSScriptRoot '..\WoR-1812'
 $PakDir = Join-Path $Source 'out\final'
 $Prefix = 'z_w12_'
 
