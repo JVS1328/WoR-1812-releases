@@ -1,6 +1,5 @@
-War of 1812 1.4.4
+War of 1812 1.4.5
 
-- Lighter on memory: about 990 MB of uniform textures the mod carried two or more times (mostly the same cloth texture saved once per facing colour) are now stored once and shared. Nothing looks different: every uniform shows exactly the same pixels as before. This should help PCs that got a black screen or low-detail textures after several rounds.
-- Updated for the War of Rights patch of November 4, 2026 (Steam build 26426403): soldiers carrying a short sword now get the patch's new movement animations.
+- Checked against the War of Rights patch of November 21, 2026 (Steam build 26832388): the patch changed only the game program and engine files, none of which the mod touches, so every mod file stays the same and there is nothing new to download. This release only marks the mod as made for the current game build.
 
 Client-side only: you can join normal servers, and other players see the vanilla game.
