@@ -1,12 +1,48 @@
 War of Rights: War of 1812 (1812-15)
 ====================================
 
-Version 1.4.3
-Built for War of Rights Steam build 26380415 (November 2, 2026).
+Version 1.5.0
+Built for War of Rights Steam build 26832388 (November 21, 2026).
 
 The United States take the USA slot; Britain and its Canadian, colonial and
 First Nations allies take the CSA slot.
 
+
+WHAT'S NEW IN 1.5.0
+-------------------
+- Faces of 1812: both armies shaved chin and lip, so every beard choice now
+  shows the side whiskers of the 1810s (down to the angle of the jaw); the
+  unshaven "shadow" stays. The darker skin range carried over from the
+  Mexican-American War mod is gone. The regiment portraits match.
+- Officers carry the 1796 pattern infantry officer's sword: gilt knuckle-bow
+  hilt with the double shells, urn pommel, silver-wire grip, straight blade,
+  black scabbard with gilt mounts.
+- Buglers sound the bugle horn of c.1811 (once-coiled, hammered copper with
+  brass mounts, green cord and tassels; the cavalry keep the yellow cord)
+  instead of the Civil War bugle.
+- New round hats, after a surviving hat of c.1812: the tall round hat with
+  black band and sunburst cockade for the militia and volunteers; a low-
+  crowned hat for the Kentucky and Tennessee men (Kentucky Rifles, Johnson's,
+  the 5th Kentucky, Coffee's, West Tennessee); the Royal and Colonial Marines
+  in their own lacquered round hat with the white-over-red tuft and white
+  tapes (Hamilton Smith, 1815). British militia and naval caps named "Round
+  Hat" now show one.
+- U.S. infantry wear the plain oval brass crossbelt plate of 1808-1815 at the
+  crossing of their belts. The Regiment of Riflemen carry no bayonet belt
+  (their rifles took no bayonet).
+- British horses: the light dragoons' blue shabraque with the yellow lace
+  border, crown and number, a white sheepskin over the saddle, brown leather
+  and the round valise. American horses lose the 1847 shield from the saddle.
+- American battery crews wear the artillery's 1813 cap instead of a British
+  shako.
+- Fixed: American officers' belt plates showed an 1832 "U.S." plate although
+  the item says None.
+
+WHAT'S NEW IN 1.4.4
+-------------------
+- Lighter on memory: about 990 MB of uniform textures the mod carried two or
+  more times are now stored once and shared. Nothing looks different.
+- Updated for the War of Rights patch of November 4, 2026.
 
 WHAT'S NEW IN 1.4.3
 -------------------
