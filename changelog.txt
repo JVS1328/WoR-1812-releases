@@ -1,5 +1,6 @@
-War of 1812 1.5.1
+War of 1812 1.5.2
 
-- Fixed: officers' and sergeants' sword belts and sashes were drawn without their belt plate, open at the front. The plates are back, in a plain 1812 form (the Civil War eagle, C.S.A., CS and state-seal devices taken off): a plain rectangular plate, a plain sash plate and a plain two-piece round clasp. American officers' "silver" plates are silver.
-- British officers' and sergeants' sash plates sit on the sash belt instead of sinking into it.
-- Gunners' and dragoons' sword belts fasten with their own buckle (British: snake clasp; American: brass frame buckle) instead of showing an open belt. Infantry still carry no waist belt (their accoutrements hang on the crossbelts).
+- Fixed: cannon aiming. Each gun is now laid so that, from the gunner's view, the top of the muzzle sits exactly where the original gun's front sight did: put the muzzle on the target and the game's ranges and elevations hold, as in the base game.
+  - 6-pounder on the 3-inch slot: was shooting a little high.
+  - 6-pounder on the Parrott slot: was shooting far high (about 1.4 degrees, roughly 25 m over at 1000 yards).
+  - 9-pounder (both Napoleon slots): the muzzle no longer covers the aim point when laying through the pendulum sight.
