@@ -1,8 +1,8 @@
 War of Rights: War of 1812 (1812-15)
 ====================================
 
-Version 1.5.0
-Built for War of Rights Steam build 26832388 (November 21, 2026).
+Version 1.5.3
+Built for War of Rights Steam build 27321723 (December 11, 2026).
 
 The United States take the USA slot; Britain and its Canadian, colonial and
 First Nations allies take the CSA slot.
