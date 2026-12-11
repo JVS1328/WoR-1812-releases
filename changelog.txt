@@ -1,6 +1,6 @@
-War of 1812 1.5.2
+War of 1812 1.5.3 - the December 11 game patch
 
-- Fixed: cannon aiming. Each gun is now laid so that, from the gunner's view, the top of the muzzle sits exactly where the original gun's front sight did: put the muzzle on the target and the game's ranges and elevations hold, as in the base game.
-  - 6-pounder on the 3-inch slot: was shooting a little high.
-  - 6-pounder on the Parrott slot: was shooting far high (about 1.4 degrees, roughly 25 m over at 1000 yards).
-  - 9-pounder (both Napoleon slots): the muzzle no longer covers the aim point when laying through the pendulum sight.
+- Updated for the War of Rights patch of December 11, 2026: the game's item data now matches the new patch (its version check and the two new candy-cane items), and the third-person animations keep the patch's new short-sword moves.
+- Nothing else changed: only two small files download.
+
+Built for the War of Rights patch of December 11, 2026 (Steam build 27321723).
