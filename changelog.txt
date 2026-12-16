@@ -1,7 +1,6 @@
-War of 1812 1.5.5 - the December 15 patch
+War of 1812 1.5.6 - the December 16 patch
 
-- The December 15 patch changed the TAB scoreboard again. The mod's scoreboard (the 1812 rank insignia and team names) is rebuilt on the new one, so it keeps working.
-- The loading-screen tips now include the patch's new and reworded tips. Its two new tips about rifle sights (100 yards, and the Lorenz's 300-yard sight) are rewritten for the mod: the arms of 1812 have fixed sights, and the Lorenz item is a smoothbore musket here.
-- Nothing else changed: two files download (about 87 MB).
+- Updated for the game's December 16 patch. The patch fixed the big candy cane's melee swing; the mod's item data is now rebuilt on the new game files, so that fix also works with the mod installed (1.5.5 would undo it).
+- Nothing else changed: one small file downloads (about 1.2 MB).
 
-Built for the War of Rights patch of December 15, 2026 (Steam build 27414083).
+Built for the War of Rights patch of December 16, 2026 (Steam build 27440814).
